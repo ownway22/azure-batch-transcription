@@ -2,6 +2,9 @@
 name = "azure-batch-transcription"
 version = "0.1.0"
 description = "Azure Speech Service Batch Transcription using REST API"
+authors = [
+    {name = "Frank Lin", email = "yu-hong.lin@microsoft.com"}
+]
 dependencies = [
     "requests",
     "python-dotenv"

@@ -59,7 +59,7 @@ azure-batch-transcription/
 ### 2. 下載專案 📥
 
 ```bash
-git clone <你的-repo-網址>
+git clone https://github.com/ownway22/azure-batch-transcription
 cd azure-batch-transcription
 ```
 
@@ -176,8 +176,9 @@ uv run main.py
 
 ## 📚 參考文件 (References)
 
-* [Batch Transcription API 請求設定](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription-create?pivots=rest-api#request-configuration-options) - API 參數詳細說明
 * [Batch Transcription 概觀](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription) - 服務架構與使用情境
+* [Batch Transcription API 請求設定](https://learn.microsoft.com/en-us/azure/ai-services/speech-service/batch-transcription-create?pivots=rest-api#request-configuration-options) - API 參數詳細說明
+* [Speech to Text REST API v3.2 (Preview) - Models](https://learn.microsoft.com/en-us/rest/api/speechtotext/models?view=rest-speechtotext-v3.2-preview.2) - 語音轉文字模型 API 文件
 * [Azure Speech Service 定價](https://azure.microsoft.com/zh-tw/pricing/details/cognitive-services/speech-services/) - 費用計算方式
 * [uv - Python package manager](https://github.com/astral-sh/uv) - 超快的套件管理工具
 
