@@ -1,0 +1,9 @@
+[project]
+name = "azure-batch-transcription"
+version = "0.1.0"
+description = "Azure Speech Service Batch Transcription using REST API"
+dependencies = [
+    "requests",
+    "python-dotenv"
+]
+requires-python = ">=3.8"
